@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jom Jom Hotel & Restaurant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #f8fafc, #e0e7ff);
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #bfa76a;
+            padding: 20px;
+            color: white;
+            font-size: 24px;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 15px;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .order-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #bfa76a;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>🍽️ Jom Jom Hotel & Restaurant</header>
+    <section class="menu">
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Breakfast">
+            <h3>সকালের নাস্তা</h3>
+            <p>৳৫০</p>
+            <a href="#" class="order-btn">Order Now</a>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Lunch/Dinner">
+            <h3>দুপুর/রাতের খাবার</h3>
+            <p>৳১৫০</p>
+            <a href="#" class="order-btn">Order Now</a>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Tea/Coffee">
+            <h3>চা / কফি</h3>
+            <p>৳৩০</p>
+            <a href="#" class="order-btn">Order Now</a>
+        </div>
+    </section>
+</body>
+</html>
